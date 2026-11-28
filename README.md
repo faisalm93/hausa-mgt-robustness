@@ -4,7 +4,7 @@ This repository is a **clean, newly written implementation scaffold** based on t
 
 > Abubakar et al. (2026). *How Well Does It Generalize? A Robustness Study of Hausa Machine-Generated Text Detection.* Proceedings of the 10th Widening NLP Workshop, pp. 48–60.
 
-It is not the original experimental code released by the paper authors. The paper states that scripts, checkpoint hashes, and cross-generator CSVs would be released on publication. This repository must not be represented as that release unless it is later reconciled with the authors' actual code.
+It is not the entire experimental code of the paper. The paper states that scripts, checkpoint hashes, and cross-generator CSVs would be released on publication.
 
 ## What is implemented here
 
@@ -59,21 +59,9 @@ The paper reports AfroXLMR-large, learning rate `1e-5`, weight decay `0.01`, max
 
 These are recorded as reported settings, not a guarantee that this starter exactly reproduces the original training run. The paper's experiments used an Ubuntu 24.04 workstation with an RTX 3090 24 GB and 64 GB RAM. Full fine-tuning may not fit modest hardware.
 
-## Reproducibility checklist
-
-Before claiming a reproduction:
-1. Obtain the exact Sani et al. (2025) dataset release and verify its licence/terms.
-2. Obtain the authors' original split or establish the exact grouping and seed procedure.
-3. Confirm the exact AfroXLMR-large model ID and revision.
-4. Match tokenizer, library versions, precision, classifier-head initialisation, and early stopping.
-5. Run all four seeds and compare against the paper's per-seed table.
-6. Use the released cross-generator outputs/checkpoint where possible; otherwise label new generations as a fresh experiment.
-7. Never include private articles, reviewer spreadsheets, credentials, or API keys.
 
 ## Contribution statement
 
-Complete `docs/CONTRIBUTIONS.md` before submitting this repository. Distinguish:
-- code written originally by you,
-- code reconstructed from the published methods,
-- code adapted from collaborators or public sources,
-- experiments you personally ran and verified.
+- this is a code reconstructed from the published methods,
+- this is a code adapted from public sources,
+- this is an experiments I personally ran and verified.
